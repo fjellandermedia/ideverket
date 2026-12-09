@@ -525,12 +525,6 @@
     },
     {
       "week": 13,
-      "slot": 2,
-      "companyId": 46,
-      "contract": false
-    },
-    {
-      "week": 13,
       "slot": 3,
       "companyId": 46,
       "contract": false
@@ -832,6 +826,12 @@
     {
       "week": 13,
       "slot": 1,
+      "companyId": 46,
+      "contract": true
+    },
+    {
+      "week": 13,
+      "slot": 2,
       "companyId": 46,
       "contract": true
     }
