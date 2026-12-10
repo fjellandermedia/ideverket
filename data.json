@@ -884,7 +884,10 @@
     {
       "id": "f1796917277572",
       "title": "Vårmarknad 10/4",
-      "companyIds": []
+      "companyIds": [
+        12,
+        13
+      ]
     },
     {
       "id": "f1796917292814",
