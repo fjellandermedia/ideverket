@@ -847,6 +847,12 @@
       "slot": 4,
       "companyId": 35,
       "contract": false
+    },
+    {
+      "week": 14,
+      "slot": 4,
+      "companyId": 4,
+      "contract": false
     }
   ],
   "fairs": [
